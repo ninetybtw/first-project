@@ -1,0 +1,68 @@
+{
+  "name": "ArmLexPrep — իրավունքի քննություններին նախապատրաստում",
+  "short_name": "ArmLexPrep",
+  "description": "Համառոտագրեր, թեստեր, քարտեր, տոմսեր և ԱԲ խորհրդատու իրավաբան ուսանողների համար։",
+  "lang": "hy",
+  "dir": "ltr",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/assets/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Մարզիչ",
+      "url": "/app",
+      "icons": [
+        {
+          "src": "/assets/favicon/android-chrome-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Տոմսերի գրադարան",
+      "short_name": "Գրադարան",
+      "url": "/library",
+      "icons": [
+        {
+          "src": "/assets/favicon/android-chrome-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Փորձնական քննություն",
+      "short_name": "Քննություն",
+      "url": "/exam",
+      "icons": [
+        {
+          "src": "/assets/favicon/android-chrome-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "theme_color": "#fbf8f5",
+  "background_color": "#fbf8f5"
+}

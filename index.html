@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="hy">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120x120.png" />
+    <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="assets/favicon/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf8f5" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="ArmLexPrep" />
+    <script>
+      (function () {
+        const saved = localStorage.getItem("lexprep-theme");
+        const prefersDark = window.matchMedia(
+          "(prefers-color-scheme: dark)",
+        ).matches;
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved || (prefersDark ? "dark" : "light"),
+        );
+      })();
+    </script>
+    <script src="/i18n-hy.js?v=20261203b"></script>
+    <script src="/i18n.js?v=20261203b"></script>
+    <script src="/account-scope.js?v=20261026100550"></script>
+    <title>ArmLexPrep — подготовка к экзаменам по праву: конспекты, тесты, билеты</title>
+    <link rel="canonical" href="https://armlexprep.am/" />
+    <meta
+      name="description"
+      content="Конспекты, судебная практика, ИИ-карточки и тесты для подготовки к семинарам и экзаменам на юрфаке."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ArmLexPrep" />
+    <meta property="og:title" content="ArmLexPrep — подготовка к экзаменам по праву: конспекты, тесты, билеты" />
+    <meta
+      property="og:description"
+      content="Конспекты, судебная практика, ИИ-карточки и тесты для подготовки к семинарам и экзаменам на юрфаке."
+    />
+    <meta property="og:url" content="https://armlexprep.am/" />
+    <meta property="og:image" content="https://armlexprep.am/assets/favicon/android-chrome-512x512.png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="ArmLexPrep — подготовка к экзаменам по праву: конспекты, тесты, билеты" />
+    <meta
+      name="twitter:description"
+      content="Конспекты, судебная практика, ИИ-карточки и тесты для подготовки к семинарам и экзаменам на юрфаке."
+    />
+    <meta name="twitter:image" content="https://armlexprep.am/assets/favicon/android-chrome-512x512.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Шрифт грузится без блокировки первой отрисовки (display=swap). -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+Armenian:wght@400;500;600;700;800&amp;family=Lora:wght@500;600;700&amp;family=Noto+Serif+Armenian:wght@500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+Armenian:wght@400;500;600;700;800&amp;family=Lora:wght@500;600;700&amp;family=Noto+Serif+Armenian:wght@500;600;700&amp;display=swap" rel="stylesheet" /></noscript>
+    <link rel="stylesheet" href="./styles/global.css?v=20261016120000" />
+    <link rel="stylesheet" href="./styles/style.css?v=20261201121911" />
+    <link rel="stylesheet" href="./styles/home.css?v=20261203" />
+    <link rel="stylesheet" href="./styles/notifications.css?v=20260927030000" />
+  </head>
+    <body class="alp-home">
+    <a class="alp-skip" href="#main">Перейти к содержанию</a>
+
+    <!-- ШАПКА: строка без «капсулы», пункты меню с номерами параграфов -->
+    <header class="header alp-header" id="header">
+      <div class="container alp-header__inner">
+        <a href="/" class="logo alp-logo" aria-label="ArmLexPrep — на главную">
+          <img class="logo__icon" src="assets/logo.svg" alt="" width="36" height="36" />
+          <span class="logo__text">ArmLexPrep</span>
+        </a>
+
+        <nav class="alp-nav" id="nav" aria-label="Разделы главной">
+          <ul class="alp-nav__list">
+            <li><a href="#contents" class="alp-nav__link"><span class="alp-nav__num" aria-hidden="true">§1</span>Оглавление</a></li>
+            <li><a href="#route" class="alp-nav__link"><span class="alp-nav__num" aria-hidden="true">§2</span>Маршрут</a></li>
+            <li><a href="#pricing" class="alp-nav__link"><span class="alp-nav__num" aria-hidden="true">§3</span>Тарифы</a></li>
+            <li><a href="#faq" class="alp-nav__link"><span class="alp-nav__num" aria-hidden="true">§4</span>Вопросы</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="/auth#login" class="btn alp-btn alp-btn--quiet" data-auth="guest">Войти</a>
+          <a href="/auth#register" class="btn alp-btn alp-btn--primary" data-auth="guest">Начать бесплатно</a>
+          <div class="profile-menu" data-auth="user" id="profileMenu">
+            <button class="profile-btn" id="profileBtn" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="profile-btn__avatar" id="profileAvatar">U</span>
+              <span class="profile-btn__text">
+                <span class="profile-btn__name" id="profileName">Профиль</span>
+                <span class="profile-btn__meta" id="profileMeta" hidden></span>
+              </span>
+              <svg class="profile-btn__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+
+            <div class="profile-dropdown" id="profileDropdown">
+              <a href="/profile#info" class="profile-dropdown__item">Личная информация</a>
+              <a href="/profile#subscription" class="profile-dropdown__item">Подписка</a>
+              <a href="/profile#stats" class="profile-dropdown__item">Статистика</a>
+              <a href="/profile#articles" class="profile-dropdown__item">Мои статьи</a>
+              <a href="/profile#tests" class="profile-dropdown__item">Мои тесты</a>
+              <a href="/profile#referral" class="profile-dropdown__item">Реферальная программа</a>
+              <a href="/support" class="profile-dropdown__item">Поддержка</a>
+              <a href="/suggestions" class="profile-dropdown__item">Предложения</a>
+              <a href="/profile#settings" class="profile-dropdown__item">Настройки</a>
+              <button type="button" class="profile-dropdown__item profile-dropdown__item--danger" id="logoutBtn">Выйти</button>
+            </div>
+          </div>
+          <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav alp-mobile-nav" id="mobileNav">
+      <ul class="mobile-nav__list">
+        <li><a href="#contents" class="mobile-nav__link">Оглавление</a></li>
+        <li><a href="#route" class="mobile-nav__link">Маршрут</a></li>
+        <li><a href="#pricing" class="mobile-nav__link">Тарифы</a></li>
+        <li><a href="#faq" class="mobile-nav__link">Вопросы</a></li>
+        <li><a href="/article" class="mobile-nav__link">Статьи</a></li>
+      </ul>
+      <div class="mobile-nav__actions">
+        <a href="/auth#login" class="btn alp-btn alp-btn--secondary btn--block" data-auth="guest">Войти</a>
+        <a href="/auth#register" class="btn alp-btn alp-btn--primary btn--block" data-auth="guest">Начать бесплатно</a>
+        <a href="/profile" class="btn alp-btn alp-btn--secondary btn--block" data-auth="user">Мой профиль</a>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- 1. ПЕРВЫЙ ЭКРАН: заголовок слева, «страница кодекса» справа -->
+      <section class="alp-hero" id="hero" aria-labelledby="heroTitle">
+        <div class="container alp-hero__grid">
+          <div class="alp-hero__text">
+            <p class="alp-kicker">Подготовка к экзаменам на юрфаке</p>
+            <h1 class="alp-hero__title" id="heroTitle">Экзамен по праву&nbsp;— по главам, а не по сотне файлов</h1>
+            <p class="alp-hero__lead">
+              Конспекты, карточки, тесты и судебная практика по каждой теме курса.
+              Выбираешь отрасль права → предмет → тему, и всё нужное уже на месте.
+            </p>
+            <div class="alp-hero__actions">
+              <a href="/auth#register" class="btn alp-btn alp-btn--primary alp-btn--lg" data-auth="guest">Создать аккаунт бесплатно</a>
+              <a href="/app" class="btn alp-btn alp-btn--primary alp-btn--lg" data-auth="user">Перейти к программе</a>
+              <a href="#pricing" class="alp-link-arrow">Посмотреть тарифы</a>
+            </div>
+            <p class="alp-hero__trial" data-auth="guest">
+              Новым пользователям — <a href="#pricing">«Про» на 14 дней за 100 ֏</a>
+            </p>
+            <dl class="alp-facts" id="heroFacts" hidden>
+              <div class="alp-facts__item">
+                <dt>дисциплин в программе</dt>
+                <dd id="statDisciplines"></dd>
+              </div>
+              <div class="alp-facts__item">
+                <dt>тем с конспектами</dt>
+                <dd id="statTopics"></dd>
+              </div>
+              <div class="alp-facts__item">
+                <dt>тарифа, один бесплатный</dt>
+                <dd>3</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="alp-page" aria-label="Пример темы в тренажёре">
+            <div class="alp-page__head">
+              <span class="alp-page__crumbs">Гражданское право <span aria-hidden="true">›</span> Обязательства</span>
+              <span class="alp-page__tag">Пример темы</span>
+            </div>
+            <h2 class="alp-page__title">Договор купли-продажи</h2>
+            <div class="alp-page__body">
+              <p class="alp-page__text">
+                По договору купли-продажи продавец обязуется
+                <mark>передать вещь в собственность</mark>
+                покупателю, а покупатель — принять товар и уплатить за него цену.
+              </p>
+              <aside class="alp-page__margin">
+                <span class="alp-page__margin-label">На полях</span>
+                Существенное условие — предмет: наименование и количество товара.
+              </aside>
+            </div>
+            <div class="alp-page__cards">
+              <div class="alp-mini alp-mini--card">
+                <span class="alp-mini__label">Карточка</span>
+                <p class="alp-mini__q">Какое условие договора купли-продажи существенное?</p>
+                <p class="alp-mini__a">Предмет: наименование и количество товара (ГК РА)</p>
+              </div>
+              <div class="alp-mini alp-mini--test">
+                <span class="alp-mini__label">Тест</span>
+                <p class="alp-mini__q">Если в договоре не указано количество товара, договор…</p>
+                <ul class="alp-mini__options">
+                  <li>заключён, количество определит суд</li>
+                  <li class="is-correct">не считается заключённым</li>
+                  <li>ничтожен</li>
+                </ul>
+              </div>
+            </div>
+            <figcaption class="alp-page__foot">
+              <span>ГК РА</span>
+              <span>≈ 5 мин чтения</span>
+            </figcaption>
+          </figure>
+        </div>
+        <svg class="alp-ridge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path class="alp-ridge__far" d="M0 120 L0 86 L180 62 L320 78 L470 40 L560 58 L700 18 L790 44 L900 30 L1040 64 L1180 48 L1320 74 L1440 60 L1440 120 Z" />
+          <path class="alp-ridge__near" d="M0 120 L0 100 L140 92 L300 104 L420 84 L600 98 L760 76 L880 94 L1060 86 L1220 100 L1360 90 L1440 96 L1440 120 Z" />
+        </svg>
+      </section>
+
+      <!-- 2. ОГЛАВЛЕНИЕ: возможности как главы книги -->
+      <section class="alp-section" id="contents" aria-labelledby="contentsTitle">
+        <div class="container alp-split">
+          <div class="alp-split__aside">
+            <p class="alp-kicker">§1 · Оглавление</p>
+            <h2 class="alp-h2" id="contentsTitle">Что внутри ArmLexPrep</h2>
+            <p class="alp-muted">
+              Восемь глав — от конспекта до экзаменационного билета.
+              Открой главу, чтобы узнать, как она устроена.
+            </p>
+          </div>
+          <ol class="alp-toc">
+            <li>
+              <details class="alp-toc__item" open>
+                <summary>
+                  <span class="alp-toc__num">I</span>
+                  <span class="alp-toc__title">Конспекты по темам</span>
+                  <span class="alp-toc__dots" aria-hidden="true"></span>
+                  <span class="alp-toc__meta">Тренажёр</span>
+                </summary>
+                <div class="alp-toc__body">
+                  <p>Категория → предмет → тема. Теория по каждой теме курса, у каждого конспекта указана дата последнего обновления. На «Максимуме» конспекты можно скачать в PDF.</p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details class="alp-toc__item">
+                <summary>
+                  <span class="alp-toc__num">II</span>
+                  <span class="alp-toc__title">Карточки с интервальным повторением</span>
+                  <span class="alp-toc__dots" aria-hidden="true"></span>
+                  <span class="alp-toc__meta">Тренажёр</span>
+                </summary>
+                <div class="alp-toc__body">
+                  <p>Нейросеть подбирает сложность карточек индивидуально — от новичка до продвинутого.</p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details class="alp-toc__item">
+                <summary>
+                  <span class="alp-toc__num">III</span>
+                  <span class="alp-toc__title">Тесты трёх видов</span>
+                  <span class="alp-toc__dots" aria-hidden="true"></span>
+                  <span class="alp-toc__meta">Тренажёр</span>
+                </summary>
+                <div class="alp-toc__body">
+                  <p>От редакции, от нейросети или созданные другими студентами — с проверкой модераторами.</p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details class="alp-toc__item">
+                <summary>
+                  <span class="alp-toc__num">IV</span>
+                  <span class="alp-toc__title">Судебная практика</span>
+                  <span class="alp-toc__dots" aria-hidden="true"></span>
+                  <span class="alp-toc__meta">К каждой теме</span>
+                </summary>
+                <div class="alp-toc__body">
+                  <p>Решения Кассационного суда и Конституционного суда РА, привязанные к каждой теме и билету.</p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details class="alp-toc__item">
+                <summary>
+                  <span class="alp-toc__num">V</span>
+                  <span class="alp-toc__title">Библиотека экзаменационных билетов</span>
+                  <span class="alp-toc__dots" aria-hidden="true"></span>
+                  <span class="alp-toc__meta">Про и Максимум</span>
+                </summary>
+                <div class="alp-toc__body">
+                  <p>Это сборники экзаменационных билетов по дисциплинам: с оглавлением, врезками с нормами и позициями судов, схемами и сносками. Библиотека доступна с оплаченной подпиской «Про» или «Максимум». Билеты можно читать только на сайте, скачать или распечатать их нельзя.</p>
+                  <a class="alp-link-arrow" href="/library">Открыть библиотеку</a>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details class="alp-toc__item">
+                <summary>
+                  <span class="alp-toc__num">VI</span>
+                  <span class="alp-toc__title">ИИ-консультант</span>
+                  <span class="alp-toc__dots" aria-hidden="true"></span>
+                  <span class="alp-toc__meta">Про и Максимум</span>
+                </summary>
+                <div class="alp-toc__body">
+                  <p>Объясняет понятия, разбирает вопросы по темам и сравнивает теории в таблице. Это помощник для подготовки, а не юридическая консультация по жизненной ситуации.</p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details class="alp-toc__item">
+                <summary>
+                  <span class="alp-toc__num">VII</span>
+                  <span class="alp-toc__title">Дуэли и турниры</span>
+                  <span class="alp-toc__dots" aria-hidden="true"></span>
+                  <span class="alp-toc__meta">Про и Максимум</span>
+                </summary>
+                <div class="alp-toc__body">
+                  <p>Тест один на один на одинаковых вопросах в реальном времени — с другим студентом или с ботом. Турниры — по сетке на выбывание.</p>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details class="alp-toc__item">
+                <summary>
+                  <span class="alp-toc__num">VIII</span>
+                  <span class="alp-toc__title">Награды за вклад</span>
+                  <span class="alp-toc__dots" aria-hidden="true"></span>
+                  <span class="alp-toc__meta">Для всех</span>
+                </summary>
+                <div class="alp-toc__body">
+                  <p>Предлагай правки и идеи карточек — после проверки редакцией получай бонусы к подписке.</p>
+                </div>
+              </details>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 3. МАРШРУТ: подготовка как восхождение -->
+      <section class="alp-section alp-section--stone" id="route" aria-labelledby="routeTitle">
+        <div class="container">
+          <div class="alp-section__head">
+            <p class="alp-kicker">§2 · Маршрут</p>
+            <h2 class="alp-h2" id="routeTitle">Как проходит подготовка</h2>
+          </div>
+          <div class="alp-route">
+            <svg class="alp-route__slope" viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <path class="alp-route__path" d="M0 200 H234 L255 140 H490 L510 80 H745 L766 20 H1000" />
+            </svg>
+            <ol class="alp-route__steps">
+              <li class="alp-route__step">
+                <span class="alp-route__mark">Базовый лагерь</span>
+                <h3>Выбираешь тему</h3>
+                <p>Находишь нужную тему через навигацию по отраслям и предметам.</p>
+              </li>
+              <li class="alp-route__step">
+                <span class="alp-route__mark">Подъём</span>
+                <h3>Изучаешь материал</h3>
+                <p>Конспект, судебная практика и карточки, подобранные под твой уровень.</p>
+              </li>
+              <li class="alp-route__step">
+                <span class="alp-route__mark">Перевал</span>
+                <h3>Проверяешь себя</h3>
+                <p>Проходишь тест — от редакции, ИИ или сообщества — и видишь пробелы.</p>
+              </li>
+              <li class="alp-route__step">
+                <span class="alp-route__mark">Вершина</span>
+                <h3>Идёшь на экзамен</h3>
+                <p>Повторяешь готовые билеты и конспекты прямо перед экзаменом.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. РАЗВОРОТЫ: дуэли и библиотека -->
+      <section class="alp-section" aria-labelledby="arenaTitle">
+        <div class="container alp-spread">
+          <div class="alp-spread__text">
+            <p class="alp-kicker">Дуэли и турниры</p>
+            <h2 class="alp-h2" id="arenaTitle">Повторение, в котором есть соперник</h2>
+            <p>Дуэль — это тест один на один на одинаковых вопросах в реальном времени, с другим студентом или с ботом для тренировки. В дуэли с ботом можно поставить до 200 монет: выигрыш зависит от силы соперника.</p>
+            <p class="alp-muted">Дуэли и турниры доступны с тарифа «Про».</p>
+          </div>
+          <div class="alp-scoreboard" aria-label="Пример дуэли">
+            <div class="alp-scoreboard__head">
+              <span>Дуэль · Гражданское право</span>
+              <span class="alp-scoreboard__tag">Пример</span>
+            </div>
+            <div class="alp-scoreboard__row">
+              <span class="alp-scoreboard__name">Ты</span>
+              <span class="alp-scoreboard__score">7</span>
+            </div>
+            <div class="alp-scoreboard__row alp-scoreboard__row--rival">
+              <span class="alp-scoreboard__name">Бот-юрист</span>
+              <span class="alp-scoreboard__score">5</span>
+            </div>
+            <div class="alp-scoreboard__foot">
+              <span>Ставка 50 монет · кэф ×1,5</span>
+              <strong>Победа: +75</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="container alp-spread alp-spread--reverse">
+          <div class="alp-spread__text">
+            <p class="alp-kicker">Библиотека</p>
+            <h2 class="alp-h2">Билеты собраны заранее</h2>
+            <p>Конспекты и билеты собраны заранее — не нужно искать по десяткам источников. Оглавление, закладка и отметки прочитанного сохраняются в аккаунте.</p>
+            <a class="alp-link-arrow" href="/library">Открыть библиотеку</a>
+          </div>
+          <div class="alp-ticketlist" aria-label="Пример оглавления сборника">
+            <div class="alp-ticketlist__head">
+              <span>Сборник билетов</span>
+              <span class="alp-scoreboard__tag">Пример</span>
+            </div>
+            <ol class="alp-ticketlist__list">
+              <li class="is-read"><span>Билет 1</span><span>Понятие и система гражданского права</span></li>
+              <li class="is-read"><span>Билет 2</span><span>Источники гражданского права</span></li>
+              <li class="is-current"><span>Билет 3</span><span>Гражданские правоотношения</span></li>
+              <li><span>Билет 4</span><span>Сделки: понятие и виды</span></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Статьи появляются, только если в блоге что-то есть -->
+      <section class="alp-section alp-section--stone" id="articles" hidden aria-labelledby="articlesTitle">
+        <div class="container">
+          <div class="alp-section__head alp-section__head--row">
+            <div>
+              <p class="alp-kicker">Статьи</p>
+              <h2 class="alp-h2" id="articlesTitle">Блог: статьи от студентов и практикующих юристов</h2>
+            </div>
+            <a class="alp-link-arrow" href="/article">Все статьи</a>
+          </div>
+          <div class="grid grid--3 alp-articles" id="homeArticlesGrid"></div>
+        </div>
+      </section>
+
+      <!-- 5. ТАРИФЫ: одна таблица сравнения -->
+      <section class="alp-section" id="pricing" aria-labelledby="pricingTitle">
+        <div class="container">
+          <div class="alp-section__head alp-section__head--row">
+            <div>
+              <p class="alp-kicker">§3 · Тарифы</p>
+              <h2 class="alp-h2" id="pricingTitle">Выбери подходящий уровень</h2>
+              <p class="alp-muted">Цены указаны за месяц. Отменить подписку можно в любой момент, а за неиспользованные дни вернём деньги.</p>
+            </div>
+            <div class="alp-billing" role="group" aria-label="Период оплаты">
+              <button type="button" class="alp-billing__btn is-active" data-billing="annual" aria-pressed="true">Год <span class="alp-billing__save">дешевле</span></button>
+              <button type="button" class="alp-billing__btn" data-billing="monthly" aria-pressed="false">Месяц</button>
+            </div>
+          </div>
+
+          <div class="alp-trial" id="trialBanner">
+            <div>
+              <p class="alp-trial__badge">Для новых пользователей</p>
+              <h3 class="alp-trial__title">14 дней «Про» за 100 ֏</h3>
+              <p>
+                Все дисциплины, тесты с разбором ответов, ИИ-консультант, библиотека билетов, дуэли и турниры.
+                Через 14 дней подписка продлится автоматически: <b>1 500 ֏ за месяц «Про»</b>.
+                Не понравится — отмените в профиле до конца пробного периода, и больше ничего не спишется.
+              </p>
+            </div>
+            <div class="alp-trial__action">
+              <a href="/auth?next=%2F%3Ftrial%3D1%23pricing#register" class="btn alp-btn alp-btn--primary alp-btn--lg" id="trialBannerBtn">Попробовать за 100 ֏</a>
+              <small id="trialBannerHint">Сначала создайте аккаунт — после регистрации вернётесь сюда к оплате</small>
+            </div>
+          </div>
+
+          <div class="alp-plans is-annual" id="pricingTable">
+            <table class="alp-plans__table">
+              <caption class="alp-sr">Сравнение тарифов</caption>
+              <thead>
+                <tr>
+                  <td class="alp-plans__corner"></td>
+                  <th scope="col" class="alp-plan" data-plan-tier="basic">
+                    <span class="alp-plan__name">Базовый</span>
+                    <span class="alp-plan__price">Бесплатно</span>
+                    <span class="alp-plan__note">Доступен сразу после регистрации — оформлять ничего не нужно</span>
+                  </th>
+                  <th scope="col" class="alp-plan alp-plan--pro" data-plan-tier="pro" data-price-card>
+                    <span class="alp-plan__name">Про</span>
+                    <span class="alp-plan__price" data-price-annual>1 000 ֏<small>/мес</small></span>
+                    <span class="alp-plan__price" data-price-monthly hidden>1 500 ֏<small>/мес</small></span>
+                    <span class="alp-plan__note" data-price-annual>12 000 ֏ раз в год</span>
+                    <a href="/auth?next=%2F%23pricing#register" class="btn alp-btn alp-btn--primary alp-btn--block price-card__cta">Зарегистрироваться и выбрать</a>
+                    <span class="alp-plan__hint" data-guest-hint>Оплата — сразу после регистрации, на этой же странице</span>
+                  </th>
+                  <th scope="col" class="alp-plan alp-plan--max" data-plan-tier="max" data-price-card>
+                    <span class="alp-plan__name">Максимум</span>
+                    <span class="alp-plan__price" data-price-annual>1 900 ֏<small>/мес</small></span>
+                    <span class="alp-plan__price" data-price-monthly hidden>2 500 ֏<small>/мес</small></span>
+                    <span class="alp-plan__note" data-price-annual>22 800 ֏ раз в год</span>
+                    <a href="/auth?next=%2F%23pricing#register" class="btn alp-btn alp-btn--secondary alp-btn--block price-card__cta">Зарегистрироваться и выбрать</a>
+                    <span class="alp-plan__hint" data-guest-hint>Оплата — сразу после регистрации, на этой же странице</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Конспекты</th>
+                  <td data-plan="Базовый">1 предмет полностью, у остальных только оглавление</td>
+                  <td data-plan="Про">Все без ограничений</td>
+                  <td data-plan="Максимум">Все без ограничений и скачивание в PDF</td>
+                </tr>
+                <tr>
+                  <th scope="row">Карточки</th>
+                  <td data-plan="Базовый">15 повторений в день</td>
+                  <td data-plan="Про">Полная колода, интервальное повторение</td>
+                  <td data-plan="Максимум">Полная колода, интервальное повторение</td>
+                </tr>
+                <tr>
+                  <th scope="row">Тесты</th>
+                  <td data-plan="Базовый">1 попытка в день, без разбора ответов</td>
+                  <td data-plan="Про"><span data-plan-annual>5 попыток в день с разбором</span><span data-plan-monthly hidden>3 попытки в день с разбором</span></td>
+                  <td data-plan="Максимум">Без лимита</td>
+                </tr>
+                <tr>
+                  <th scope="row">Пробный экзамен</th>
+                  <td data-plan="Базовый"><span class="alp-no">Нет</span></td>
+                  <td data-plan="Про">3 попытки в месяц</td>
+                  <td data-plan="Максимум">Без лимита</td>
+                </tr>
+                <tr>
+                  <th scope="row">Библиотека билетов</th>
+                  <td data-plan="Базовый"><span class="alp-no">Нет</span></td>
+                  <td data-plan="Про"><span class="alp-yes">Есть</span></td>
+                  <td data-plan="Максимум"><span class="alp-yes">Есть</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">ИИ-консультант</th>
+                  <td data-plan="Базовый"><span class="alp-no">Нет</span></td>
+                  <td data-plan="Про"><span data-plan-annual>5 запросов в день и продвинутый, с файлами, — ещё 10</span><span data-plan-monthly hidden>5 запросов в день</span></td>
+                  <td data-plan="Максимум"><span data-plan-annual>35 запросов в день и продвинутый, с файлами, — ещё 50</span><span data-plan-monthly hidden>35 запросов в день</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Дуэли</th>
+                  <td data-plan="Базовый"><span class="alp-no">Нет</span></td>
+                  <td data-plan="Про"><span data-plan-annual>5 в день</span><span data-plan-monthly hidden>3 в день</span></td>
+                  <td data-plan="Максимум">Без лимита</td>
+                </tr>
+                <tr>
+                  <th scope="row">Турниры, без взноса</th>
+                  <td data-plan="Базовый"><span class="alp-no">Нет</span></td>
+                  <td data-plan="Про"><span data-plan-annual>3 в месяц</span><span data-plan-monthly hidden>1 в месяц</span></td>
+                  <td data-plan="Максимум"><span data-plan-annual>До 10 в месяц</span><span data-plan-monthly hidden>До 5 в месяц</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Свои тесты и статьи</th>
+                  <td data-plan="Базовый"><span class="alp-no">Нельзя публиковать</span></td>
+                  <td data-plan="Про">Публикация после модерации</td>
+                  <td data-plan="Максимум">Публикация после модерации</td>
+                </tr>
+                <tr>
+                  <th scope="row">Реклама партнёров</th>
+                  <td data-plan="Базовый">Есть</td>
+                  <td data-plan="Про"><span class="alp-yes">Без рекламы</span></td>
+                  <td data-plan="Максимум"><span class="alp-yes">Без рекламы</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="alp-terms">
+            <ul class="alp-terms__list">
+              <li><b>Отмена в любой момент.</b> Профиль → «Подписка» → «Отменить подписку». Без звонков и заявлений;
+              доступ сохранится до конца оплаченного периода, следующего списания не будет.</li>
+              <li><b>Возврат за неиспользованное время.</b> Если передумали — напишите в
+              <a href="/support">поддержку</a>, и мы вернём деньги за оставшиеся дни пропорционально, в том числе
+              за годовую подписку. Порядок — в разделе 8 <a href="/legal#offer">оферты</a>.</li>
+              <li><b>Напоминание перед списанием.</b> За 3 дня и за 1 день до автопродления пришлём уведомление с датой и суммой.</li>
+            </ul>
+            <p class="alp-terms__pay">Оплата подписки — картами ArCa, Visa и Mastercard. Оплата проходит на защищённой странице банка по протоколу TLS — номер карты, CVC и другие
+              платёжные реквизиты вводятся там же и никогда не передаются и не хранятся на серверах ArmLexPrep.
+              Оплачивая подписку или пробный период, вы принимаете условия <a href="/legal#offer">публичной оферты</a>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. ВОПРОСЫ: заголовок слева, ответы справа -->
+      <section class="alp-section alp-section--stone" id="faq" aria-labelledby="faqTitle">
+        <div class="container alp-split">
+          <div class="alp-split__aside alp-split__aside--sticky">
+            <p class="alp-kicker">§4 · Вопросы</p>
+            <h2 class="alp-h2" id="faqTitle">Частые вопросы</h2>
+            <p class="alp-muted">Не нашли ответ? Напишите в <a href="/support">поддержку</a> или на <a href="mailto:support@armlexprep.am">support@armlexprep.am</a>.</p>
+          </div>
+          <div class="alp-faq">
+            <details class="alp-faq__item">
+              <summary>Какие дисциплины сейчас доступны?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Основные дисциплины юридических факультетов Армении: гражданское, уголовное, конституционное и административное право, гражданский и уголовный процесс, теория государства и права и другие. По каждой дисциплине есть конспекты, карточки и тесты, по многим темам ещё и судебная практика. Каталог пополняется, актуальное число дисциплин и тем показано в начале страницы.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Насколько актуальны материалы?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                У каждого конспекта в тренажёре указана дата последнего обновления. Сборники билетов в библиотеке сверены с действующим законодательством на дату, указанную в описании сборника, а места, где закон или практика изменились, отмечены в тексте отдельными врезками «Актуализация». Если заметили устаревшую норму или ошибку, напишите нам через форму обратной связи внизу страницы — проверим и исправим.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Что входит в бесплатный «Базовый» тариф?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Одна дисциплина полностью, у остальных только оглавление. До 15 карточек и одна попытка теста в день, без разбора ответов. ИИ-консультанта, дуэлей, турниров, пробного экзамена и библиотеки на нём нет. Тариф включается сразу после регистрации, оплачивать ничего не нужно. Чтобы попробовать всё остальное, оформите пробный период «Про»: 14 дней за 100 ֏.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Как работает пробный период за 100 ֏?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Новым пользователям — тем, кто ещё не оформлял подписку, — доступен тариф «Про» на 14 дней за 100 ֏. При оплате карта привязывается для автопродления: через 14 дней спишется 1 500 ֏ за месяц «Про», дальше — раз в месяц. За 3 дня и за 1 день до списания придёт напоминание. Если не хотите продолжать, в профиле откройте «Подписка» → «Отменить подписку» до конца пробного периода: доступ сохранится до этой даты, и больше ничего не спишется. Пробный период можно оформить один раз.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Чем отличаются «Про» и «Максимум»?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                «Про» открывает все дисциплины без ограничений, тесты с разбором ошибок, пробный экзамен (3 попытки в месяц), библиотеку билетов, ИИ-консультанта, дуэли и турниры, а также публикацию своих тестов и статей. «Максимум» включает всё из «Про», плюс безлимитные пробные экзамены и дуэли, больше турниров и запросов к ИИ и скачивание конспектов в PDF. Точные лимиты указаны в разделе «Тарифы» выше.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Чем годовая подписка отличается от помесячной?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                В пересчёте на месяц она дешевле: «Про» стоит 1 000 ֏ вместо 1 500 ֏ (12 000 ֏ за год), «Максимум» — 1 900 ֏ вместо 2 500 ֏ (22 800 ֏ за год). И даёт больше. На «Про»: 5 попыток теста в день вместо 3, 5 дуэлей в день вместо 3, 3 турнира в месяц вместо 1. На «Максимуме»: 10 турниров в месяц вместо 5. На обоих тарифах добавляется продвинутый ИИ-консультант, которому можно прикрепить свой файл: 10 запросов в день на «Про», 50 на «Максимуме» — сверх обычных 5 и 35. Если передумаете, за неиспользованные месяцы вернём деньги.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Что такое библиотека?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Это сборники экзаменационных билетов по дисциплинам: с оглавлением, врезками с нормами и позициями судов, схемами и сносками. Библиотека доступна с оплаченной подпиской «Про» или «Максимум». Билеты можно читать только на сайте, скачать или распечатать их нельзя.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Как работают дуэли и турниры?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Дуэль — это тест один на один на одинаковых вопросах в реальном времени, с другим студентом или с ботом для тренировки. В дуэли с ботом можно поставить до 200 монет: выигрыш зависит от силы соперника — ставка ×1,2 у «Стажёра», ×1,5 у «Юриста» и ×2 у «Судьи», при ничьей ставка возвращается. Турнир устроен так же, только участники играют по сетке на выбывание. Дуэли доступны с «Про»: 3 в день, при годовой подписке 5, на «Максимуме» без ограничений. Турниры считаются по месяцам: на «Про» 1 (при годовой подписке 3), на «Максимуме» 5 (при годовой подписке 10).
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Как работает ИИ-консультант?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Это чат в тренажёре, кнопка в правом нижнем углу. Он объясняет понятия, разбирает вопросы по темам и сравнивает теории в таблице. Это помощник для подготовки, а не юридическая консультация по жизненной ситуации. Он доступен с «Про»: 5 запросов в день, на «Максимуме» — 35. При годовой подписке добавляется продвинутый консультант с прикреплением файла: 10 запросов в день на «Про», 50 на «Максимуме». Сверх лимита запросы можно докупить за монеты в магазине.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>За что начисляются монеты и на что их тратить?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Монеты начисляются за занятия: карточки, тесты, дуэли и другие действия, которые дают опыт. В магазине их можно обменять на дополнительные попытки тестов, запросы к ИИ, билеты в турнир или на апгрейд тарифа на 30 дней. Апгрейд за монеты не открывает библиотеку: она доступна только с оплаченной подпиской.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Кто проверяет пользовательские тесты и статьи?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Модераторы ArmLexPrep: тест или статья попадают в общую базу только после проверки. Публиковать свои материалы можно на тарифах «Про» и «Максимум».
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Можно ли заниматься без интернета?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Тренажёр, тесты, дуэли и библиотека работают только онлайн. На «Максимуме» конспекты можно скачать в PDF и читать без интернета.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>На скольких устройствах можно заниматься?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Одновременно — на трёх. Список устройств, с которых выполнен вход, находится в профиле: «Настройки» → «Устройства». Там же можно выйти с ненужного устройства.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Есть ли приложение для телефона?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Да: ArmLexPrep можно установить на iPhone и Android прямо с сайта, без App Store и Google Play. На iPhone откройте сайт в Safari, нажмите «Поделиться» и выберите «На экран „Домой“». На Android в Chrome нажмите ⋮ и выберите «Установить приложение» или «Добавить на главный экран». Значок появится на главном экране, а ArmLexPrep будет открываться на весь экран, как обычное приложение. <a href="#" data-install-app>Подробная инструкция</a>
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Как отменить подписку?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                В профиле откройте раздел «Подписка» и нажмите «Отменить подписку». Это отключит автопродление: доступ сохранится до конца оплаченного периода, а следующего списания не будет. Штрафов нет.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Можно ли вернуть деньги?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Да. Отказаться от подписки можно в любой момент, и мы вернём деньги за неиспользованное время — пропорционально оставшимся дням. Это касается и годовой подписки: например, если отказаться через 3 месяца, вернём стоимость оставшихся 9 месяцев (без 3 использованных). Напишите в поддержку с email, на который зарегистрирован аккаунт, и укажите дату платежа. Порядок описан в разделе 8 публичной оферты.
+                </p>
+              </div>
+            </details>
+            <details class="alp-faq__item">
+              <summary>Когда откроется доступ после оплаты?</summary>
+              <div class="alp-faq__answer">
+                <p>
+                Сразу после того, как банк подтвердит платёж: тариф включится автоматически, без ручной проверки. ArmLexPrep — онлайн-сервис, физической доставки нет.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. ФИНАЛЬНЫЙ ПРИЗЫВ -->
+      <section class="alp-cta" id="cta" data-auth="guest" aria-labelledby="ctaTitle">
+        <div class="container alp-cta__inner">
+          <div>
+            <h2 class="alp-cta__title" id="ctaTitle">Начни готовиться уже сегодня</h2>
+            <p>Регистрация бесплатная: базовый тариф доступен сразу, без оплаты. А всё из «Про» можно попробовать 14 дней за 100 ֏.</p>
+          </div>
+          <div class="alp-cta__actions">
+            <a href="/auth#register" class="btn alp-btn alp-btn--light alp-btn--lg">Создать аккаунт</a>
+            <a href="/auth#login" class="alp-cta__login">Уже есть аккаунт? <span>Войти</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ПОДВАЛ: тёмный, с формой обратной связи -->
+    <footer class="alp-footer">
+      <svg class="alp-footer__ridge" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 60 L0 44 L160 30 L300 40 L460 14 L560 30 L700 2 L800 24 L960 16 L1100 36 L1260 22 L1440 38 L1440 60 Z" />
+      </svg>
+      <div class="container alp-footer__grid">
+        <div class="alp-footer__brand">
+          <a href="/" class="logo alp-logo alp-logo--light">
+            <img class="logo__icon" src="assets/logo.svg" alt="" width="36" height="36" />
+            <span class="logo__text">ArmLexPrep</span>
+          </a>
+          <p>Платформа подготовки к семинарам и экзаменам для студентов юрфака.</p>
+          <a href="mailto:support@armlexprep.am">support@armlexprep.am</a>
+        </div>
+        <nav class="alp-footer__col" aria-label="Навигация">
+          <h3>Навигация</h3>
+          <a href="#contents">Оглавление</a>
+          <a href="#pricing">Тарифы</a>
+          <a href="#faq">Вопросы</a>
+          <a href="/article">Статьи</a>
+          <a href="/library">Библиотека</a>
+          <a href="#" data-install-app>Скачать приложение (iOS и Android)</a>
+        </nav>
+        <nav class="alp-footer__col" aria-label="Документы">
+          <h3>Документы</h3>
+          <a href="/legal#terms">Пользовательское соглашение</a>
+          <a href="/legal#privacy">Политика конфиденциальности</a>
+          <a href="/legal#offer">Публичная оферта</a>
+          <a href="/legal#rules">Правила дуэлей и турниров</a>
+        </nav>
+        <section class="alp-footer__feedback" id="feedback" aria-labelledby="feedbackTitle">
+          <h3 id="feedbackTitle">Есть идея или нашёл неточность?</h3>
+          <p>Предложи правку, идею карточки или расскажи, чего не хватает — читаем каждое сообщение.</p>
+          <form class="alp-form" id="feedbackForm">
+            <div class="alp-form__row">
+              <div class="alp-form__field">
+                <label for="fbName">Имя</label>
+                <input class="form-input" type="text" id="fbName" name="name" placeholder="Как к вам обращаться" autocomplete="name" required />
+              </div>
+              <div class="alp-form__field">
+                <label for="fbEmail">Email</label>
+                <input class="form-input" type="email" id="fbEmail" name="email" placeholder="you@example.com" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="alp-form__field">
+              <label for="fbMessage">Сообщение</label>
+              <textarea class="form-textarea" id="fbMessage" name="message" rows="3" placeholder="Опишите правку, идею или проблему" required></textarea>
+            </div>
+            <div class="alp-form__submit">
+              <button type="submit" class="btn alp-btn alp-btn--light">Отправить</button>
+              <span class="feedback__success" id="feedbackSuccess" role="status">Спасибо, сообщение отправлено</span>
+            </div>
+          </form>
+        </section>
+      </div>
+      <div class="container alp-footer__bottom">
+        <p>© 2026 ArmLexPrep. Все права защищены.</p>
+      </div>
+    </footer>
+
+    <script src="validation.js?v=20261017120000"></script>
+    <script src="vendor/supabase-js.min.js"></script>
+    <script src="api.js?v=20261201121911"></script>
+    <script src="dialog.js?v=20260924150000"></script>
+    <script src="notifications.js?v=20260930040000"></script>
+    <script src="script.js?v=20261201121911"></script>
+    <script>
+      (async function loadHomeArticles() {
+        const grid = document.getElementById('homeArticlesGrid');
+        if (!grid || typeof LexPrepApi === 'undefined') return;
+        try {
+          const articles = await LexPrepApi.listPublishedUserArticles();
+          const latest = articles.slice(0, 3);
+          // Раздел статей на главной показываем, только когда есть что
+          // показать: пустой блог выглядит заброшенным.
+          if (!latest.length) return;
+          const section = document.getElementById('articles');
+          if (section) section.hidden = false;
+          grid.innerHTML = latest.map(a => `
+            <a class="article-card reveal" href="/article?open=${encodeURIComponent(a.id)}">
+              <div class="article-card__body">
+                <span class="article-card__tag">${escapeHtml(a.topic || 'Статья')}</span>
+                <h3>${escapeHtml(a.title)}</h3>
+                <p>${escapeHtml(a.excerpt || '')}</p>
+                <div class="article-card__meta">
+                  <span class="article-card__avatar">${escapeHtml((a.authorName || 'A').trim().charAt(0).toUpperCase())}</span>
+                  <div class="article-card__meta-text">
+                    <span>${escapeHtml(a.authorName || 'Аноним')}</span>
+                    <span>${a.readTime || 1} мин чтения</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          `).join('');
+        } catch (e) {
+          /* раздел остаётся скрытым */
+        }
+      })();
+    </script>
+    <script>
+      // Факты под заголовком (число дисциплин и тем) показываем, только когда
+      // script.js получил их из базы: выдуманные цифры на главной не ставим.
+      (function revealFacts() {
+        const facts = document.getElementById('heroFacts');
+        const cells = ['statDisciplines', 'statTopics'].map(id => document.getElementById(id)).filter(Boolean);
+        if (!facts || !cells.length) return;
+        const check = () => {
+          if (cells.every(el => el.textContent.trim())) { facts.hidden = false; return true; }
+          return false;
+        };
+        if (check()) return;
+        const mo = new MutationObserver(() => { if (check()) mo.disconnect(); });
+        cells.forEach(el => mo.observe(el, { childList: true, characterData: true, subtree: true }));
+      })();
+    </script>
+    <script>
+      // Таблица тарифов: один переключатель «Год / Месяц» на всю таблицу.
+      // Выбор периода влияет на показанные цены и лимиты и на то, какой
+      // период уйдёт в оплату (см. ниже).
+      (function initBilling() {
+        const table = document.getElementById('pricingTable');
+        const buttons = document.querySelectorAll('[data-billing]');
+        if (!table || !buttons.length) return;
+        function apply(period) {
+          const isAnnual = period === 'annual';
+          table.classList.toggle('is-annual', isAnnual);
+          buttons.forEach(b => {
+            const on = b.dataset.billing === period;
+            b.classList.toggle('is-active', on);
+            b.setAttribute('aria-pressed', String(on));
+          });
+          table.querySelectorAll('[data-price-monthly], [data-plan-monthly]').forEach(el => { el.hidden = isAnnual; });
+          table.querySelectorAll('[data-price-annual], [data-plan-annual]').forEach(el => { el.hidden = !isAnnual; });
+        }
+        buttons.forEach(b => b.addEventListener('click', () => apply(b.dataset.billing)));
+        apply('annual');
+      })();
+    </script>
+    <script>
+      // Кнопка тарифа в шапке таблицы:
+      //   - гость — обычный переход на регистрацию (href), потом возврат сюда;
+      //   - тот же тариф, что уже активен, — «Ваш текущий тариф», без действия;
+      //   - тариф выше текущего — сразу оплата;
+      //   - тариф ниже текущего — подтверждение и смена в конце оплаченного
+      //     периода, без оплаты сейчас.
+      const TIER_RANK = { basic: 0, pro: 1, max: 2 };
+      const TIER_TITLES = { basic: 'Базовый', pro: 'Про', max: 'Максимум' };
+
+      function getCachedUser() {
+        try { return JSON.parse(localStorage.getItem('lexprep_user') || 'null'); } catch (e) { return null; }
+      }
+
+      function getActiveServerTier(user) {
+        if (!user || !user.planTier || !user.planExpiresAt) return 'basic';
+        return new Date(user.planExpiresAt).getTime() > Date.now() ? user.planTier : 'basic';
+      }
+
+      function currentBillingPeriod() {
+        const table = document.getElementById('pricingTable');
+        return table && table.classList.contains('is-annual') ? 'annual' : 'monthly';
+      }
+
+      document.querySelectorAll('[data-price-card][data-plan-tier]').forEach(card => {
+        const cta = card.querySelector('.price-card__cta');
+        if (!cta) return;
+        const planTier = card.dataset.planTier;
+        const guestHint = card.querySelector('[data-guest-hint]');
+
+        function refreshCtaState() {
+          const user = getCachedUser();
+          const currentTier = getActiveServerTier(user);
+          if (guestHint) guestHint.hidden = !!user;
+          if (!user) {
+            cta.textContent = 'Зарегистрироваться и выбрать';
+            cta.removeAttribute('aria-disabled');
+            cta.classList.remove('price-card__cta--current');
+          } else if (currentTier === planTier) {
+            cta.textContent = 'Ваш текущий тариф';
+            cta.setAttribute('aria-disabled', 'true');
+            cta.classList.add('price-card__cta--current');
+          } else {
+            cta.textContent = 'Перейти к оплате';
+            cta.removeAttribute('aria-disabled');
+            cta.classList.remove('price-card__cta--current');
+          }
+        }
+        refreshCtaState();
+
+        cta.addEventListener('click', async (e) => {
+          const user = getCachedUser();
+          if (!user || typeof LexPrepApi === 'undefined') return;
+
+          e.preventDefault();
+          if (cta.getAttribute('aria-disabled') === 'true') return;
+
+          const billingPeriod = currentBillingPeriod();
+          const currentTier = getActiveServerTier(user);
+
+          if (currentTier !== 'basic' && TIER_RANK[planTier] < TIER_RANK[currentTier]) {
+            const priceEl = card.querySelector('.alp-plan__price:not([hidden])');
+            const priceText = priceEl ? priceEl.textContent.trim() : '';
+            const expiresDate = new Date(user.planExpiresAt).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+            const confirmed = await LexPrepDialog.confirm(
+              `Сейчас у вас тариф «${TIER_TITLES[currentTier]}» до ${expiresDate}. Перейти на «${TIER_TITLES[planTier]}»?\n\n` +
+              `После окончания оплаченного периода «${TIER_TITLES[currentTier]}» ваш тариф станет «${TIER_TITLES[planTier]}», ` +
+              `дальше будет списываться ${priceText}.`,
+              'Подтвердите смену тарифа'
+            );
+            if (!confirmed) return;
+
+            cta.textContent = 'Планируем…';
+            cta.style.pointerEvents = 'none';
+            try {
+              await LexPrepApi.scheduleDowngrade({ planTier, billingPeriod });
+              alert(`Готово — после ${expiresDate} тариф сменится на «${TIER_TITLES[planTier]}».`);
+            } catch (err) {
+              alert('Ошибка: ' + err.message);
+            } finally {
+              cta.style.pointerEvents = '';
+              refreshCtaState();
+            }
+            return;
+          }
+
+          const originalText = cta.textContent;
+          cta.textContent = 'Открываем оплату…';
+          cta.style.pointerEvents = 'none';
+          try {
+            const paymentUrl = await LexPrepApi.initSubscriptionPayment({ planTier, billingPeriod });
+            window.location.href = paymentUrl;
+          } catch (err) {
+            alert('Ошибка: ' + err.message);
+            cta.textContent = originalText;
+            cta.style.pointerEvents = '';
+          }
+        });
+      });
+
+      // Пробный период «Про» на 14 дней за 100 ֏ (supabase/trial.sql). Гость
+      // видит баннер с переходом на регистрацию; вошедший — только если
+      // ещё имеет право на пробный (иначе баннер прячем).
+      (async function initTrialBanner() {
+        const banner = document.getElementById('trialBanner');
+        const btn = document.getElementById('trialBannerBtn');
+        const hint = document.getElementById('trialBannerHint');
+        if (!banner || !btn) return;
+        const user = getCachedUser();
+        if (!user) return;
+
+        banner.hidden = true;
+        if (user.isAdmin || getActiveServerTier(user) !== 'basic' || typeof LexPrepApi === 'undefined') return;
+        let eligible = false;
+        try { eligible = await LexPrepApi.getTrialEligibility(); } catch (e) { eligible = false; }
+        if (!eligible) return;
+        banner.hidden = false;
+        hint.textContent = 'Спишем 100 ֏ и привяжем карту для автопродления. Отменить можно в профиле.';
+        if (new URLSearchParams(location.search).get('trial') === '1') {
+          banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        btn.addEventListener('click', async (e) => {
+          e.preventDefault();
+          const until = new Date(Date.now() + 14 * 24 * 60 * 60 * 1000)
+            .toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' });
+          const confirmed = await LexPrepDialog.confirm(
+            `Сейчас спишем 100 ֏ — тариф «Про» включится на 14 дней, до ${until}.\n\n` +
+            `${until} подписка продлится автоматически: 1 500 ֏ за месяц «Про», дальше — каждый месяц. ` +
+            'Чтобы не продлевать, отмените подписку в профиле до этой даты — больше ничего не спишется.',
+            'Пробный период за 100 ֏'
+          );
+          if (!confirmed) return;
+          const original = btn.textContent;
+          btn.textContent = 'Открываем оплату…';
+          btn.style.pointerEvents = 'none';
+          try {
+            window.location.href = await LexPrepApi.initSubscriptionPayment({ trial: true });
+          } catch (err) {
+            alert('Ошибка: ' + err.message);
+            btn.textContent = original;
+            btn.style.pointerEvents = '';
+          }
+        });
+      })();
+
+      // Скидка по промокоду: показываем её под ценой платных тарифов.
+      (function showPromoDiscount() {
+        const user = getCachedUser();
+        const pct = user && Number(user.pendingDiscountPercent);
+        if (!pct) return;
+        document.querySelectorAll('[data-price-card][data-plan-tier]').forEach(card => {
+          if (card.querySelector('.alp-plan__promo')) return;
+          const note = document.createElement('span');
+          note.className = 'alp-plan__note alp-plan__promo';
+          note.textContent = `Ваша скидка по промокоду: −${pct}% на первую оплату`;
+          const cta = card.querySelector('.price-card__cta');
+          if (cta) cta.before(note);
+        });
+      })();
+    </script>
+    <script src="cookie-consent.js?v=20260930040000"></script>
+  </body>
+</html>
